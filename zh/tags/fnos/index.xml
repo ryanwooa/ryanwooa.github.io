@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>FnOS on Ryan&#39;s Blog</title>
+    <link>https://ryanwooa.github.io/zh/tags/fnos/</link>
+    <description>Recent content in FnOS on Ryan&#39;s Blog</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>zh</language>
+    <lastBuildDate>Sat, 31 Oct 2026 20:30:00 +1300</lastBuildDate>
+    <atom:link href="https://ryanwooa.github.io/zh/tags/fnos/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>家用 NAS 搭建（一）：在小主机上安装飞牛 fnOS</title>
+      <link>https://ryanwooa.github.io/zh/posts/tech/fnos/</link>
+      <pubDate>Sat, 31 Oct 2026 20:30:00 +1300</pubDate>
+      <guid>https://ryanwooa.github.io/zh/posts/tech/fnos/</guid>
+      <description>&lt;p&gt;我想在家里放一台一直开着的小机器，做三件事：备份手机照片、共享文件、远程开发。&lt;/p&gt;
+&lt;p&gt;最后用的是一台 Beelink EQ14 小主机，装了飞牛 fnOS。整个过程分成三篇：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;安装飞牛 fnOS&lt;/strong&gt;（这一篇）&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ryanwooa.github.io/zh/posts/tech/tailscale/&#34;&gt;用 Tailscale 远程访问&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ryanwooa.github.io/zh/posts/tech/immich/&#34;&gt;用 Immich 备份照片&lt;/a&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;文章里的 IP 地址都是示例，换成自己的就行。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

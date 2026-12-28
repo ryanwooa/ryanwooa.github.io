@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>VPN on Ryan&#39;s Blog</title>
+    <link>https://ryanwooa.github.io/zh/tags/vpn/</link>
+    <description>Recent content in VPN on Ryan&#39;s Blog</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>zh</language>
+    <lastBuildDate>Sat, 14 Nov 2026 21:10:00 +1300</lastBuildDate>
+    <atom:link href="https://ryanwooa.github.io/zh/tags/vpn/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>家用 NAS 搭建（二）：用 Tailscale 远程访问</title>
+      <link>https://ryanwooa.github.io/zh/posts/tech/tailscale/</link>
+      <pubDate>Sat, 14 Nov 2026 21:10:00 +1300</pubDate>
+      <guid>https://ryanwooa.github.io/zh/posts/tech/tailscale/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://ryanwooa.github.io/zh/posts/tech/fnos/&#34;&gt;上一篇&lt;/a&gt;
+把飞牛 NAS 装好了，在家里可以用。这一篇解决另一个问题：&lt;strong&gt;人在外面，怎么访问家里的 NAS？&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;系列文章：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;a href=&#34;https://ryanwooa.github.io/zh/posts/tech/fnos/&#34;&gt;安装飞牛 fnOS&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;用 Tailscale 远程访问&lt;/strong&gt;（这一篇）&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ryanwooa.github.io/zh/posts/tech/immich/&#34;&gt;用 Immich 备份照片&lt;/a&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;文章里的 IP 地址都是示例。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

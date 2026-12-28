@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Immich on Ryan&#39;s Blog</title>
+    <link>https://ryanwooa.github.io/en/tags/immich/</link>
+    <description>Recent content in Immich on Ryan&#39;s Blog</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-US</language>
+    <lastBuildDate>Sat, 28 Nov 2026 16:40:00 +1300</lastBuildDate>
+    <atom:link href="https://ryanwooa.github.io/en/tags/immich/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Home NAS, Part 3: Backing Up Phone Photos with Immich</title>
+      <link>https://ryanwooa.github.io/en/posts/tech/immich/</link>
+      <pubDate>Sat, 28 Nov 2026 16:40:00 +1300</pubDate>
+      <guid>https://ryanwooa.github.io/en/posts/tech/immich/</guid>
+      <description>&lt;p&gt;The main reason I built a NAS was to back up the photos on my phone. This post covers how I do that with Immich.&lt;/p&gt;
+&lt;p&gt;The series:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;a href=&#34;https://ryanwooa.github.io/en/posts/tech/fnos/&#34;&gt;Installing fnOS&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ryanwooa.github.io/en/posts/tech/tailscale/&#34;&gt;Remote access with Tailscale&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Photo backup with Immich&lt;/strong&gt; (this one)&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;The IP addresses are examples: &lt;code&gt;192.168.1.10&lt;/code&gt; is the NAS on the local network, and &lt;code&gt;100.64.0.10&lt;/code&gt; is its Tailscale address.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;why-immich&#34;&gt;&lt;strong&gt;Why Immich?&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;fnOS comes with its own photo app, which also has automatic backup and AI features. I still went with Immich:&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -16,5 +16,54 @@
       <description>&lt;p&gt;我有一台点音（Divoom）的 Times Frame，一块 10.1 寸的彩色电子相框。平时就放放照片，挺好看，但也就这样了。&lt;/p&gt;
 &lt;p&gt;后来看到很多人在改造各种小屏幕设备，我就想：这台能不能也改一下？&lt;/p&gt;</description>
     </item>
+    <item>
+      <title>家用 NAS 搭建（三）：用 Immich 备份手机照片</title>
+      <link>https://ryanwooa.github.io/zh/posts/tech/immich/</link>
+      <pubDate>Sat, 28 Nov 2026 16:40:00 +1300</pubDate>
+      <guid>https://ryanwooa.github.io/zh/posts/tech/immich/</guid>
+      <description>&lt;p&gt;装 NAS 最主要的目的，就是备份手机里的照片。这一篇讲怎么用 Immich 来做。&lt;/p&gt;
+&lt;p&gt;系列文章：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;a href=&#34;https://ryanwooa.github.io/zh/posts/tech/fnos/&#34;&gt;安装飞牛 fnOS&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ryanwooa.github.io/zh/posts/tech/tailscale/&#34;&gt;用 Tailscale 远程访问&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;用 Immich 备份照片&lt;/strong&gt;（这一篇）&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;文章里的 IP 地址都是示例：&lt;code&gt;192.168.1.10&lt;/code&gt; 是 NAS 的局域网地址，&lt;code&gt;100.64.0.10&lt;/code&gt; 是它的 Tailscale 地址。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>家用 NAS 搭建（二）：用 Tailscale 远程访问</title>
+      <link>https://ryanwooa.github.io/zh/posts/tech/tailscale/</link>
+      <pubDate>Sat, 14 Nov 2026 21:10:00 +1300</pubDate>
+      <guid>https://ryanwooa.github.io/zh/posts/tech/tailscale/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://ryanwooa.github.io/zh/posts/tech/fnos/&#34;&gt;上一篇&lt;/a&gt;
+把飞牛 NAS 装好了，在家里可以用。这一篇解决另一个问题：&lt;strong&gt;人在外面，怎么访问家里的 NAS？&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;系列文章：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;a href=&#34;https://ryanwooa.github.io/zh/posts/tech/fnos/&#34;&gt;安装飞牛 fnOS&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;用 Tailscale 远程访问&lt;/strong&gt;（这一篇）&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ryanwooa.github.io/zh/posts/tech/immich/&#34;&gt;用 Immich 备份照片&lt;/a&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;文章里的 IP 地址都是示例。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>家用 NAS 搭建（一）：在小主机上安装飞牛 fnOS</title>
+      <link>https://ryanwooa.github.io/zh/posts/tech/fnos/</link>
+      <pubDate>Sat, 31 Oct 2026 20:30:00 +1300</pubDate>
+      <guid>https://ryanwooa.github.io/zh/posts/tech/fnos/</guid>
+      <description>&lt;p&gt;我想在家里放一台一直开着的小机器，做三件事：备份手机照片、共享文件、远程开发。&lt;/p&gt;
+&lt;p&gt;最后用的是一台 Beelink EQ14 小主机，装了飞牛 fnOS。整个过程分成三篇：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;安装飞牛 fnOS&lt;/strong&gt;（这一篇）&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ryanwooa.github.io/zh/posts/tech/tailscale/&#34;&gt;用 Tailscale 远程访问&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ryanwooa.github.io/zh/posts/tech/immich/&#34;&gt;用 Immich 备份照片&lt;/a&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;文章里的 IP 地址都是示例，换成自己的就行。&lt;/p&gt;</description>
+    </item>
   </channel>
 </rss>
