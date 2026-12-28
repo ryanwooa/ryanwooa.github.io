@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>NAS on Ryan&#39;s Blog</title>
+    <link>https://ryanwooa.github.io/zh/tags/nas/</link>
+    <description>Recent content in NAS on Ryan&#39;s Blog</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>zh</language>
+    <lastBuildDate>Mon, 28 Dec 2026 14:10:00 +1300</lastBuildDate>
+    <atom:link href="https://ryanwooa.github.io/zh/tags/nas/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>把点音相框改成桌面信息屏</title>
+      <link>https://ryanwooa.github.io/zh/posts/tech/divoomframe/</link>
+      <pubDate>Mon, 28 Dec 2026 14:10:00 +1300</pubDate>
+      <guid>https://ryanwooa.github.io/zh/posts/tech/divoomframe/</guid>
+      <description>&lt;p&gt;我有一台点音（Divoom）的 Times Frame，一块 10.1 寸的彩色电子相框。平时就放放照片，挺好看，但也就这样了。&lt;/p&gt;
+&lt;p&gt;后来看到很多人在改造各种小屏幕设备，我就想：这台能不能也改一下？&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

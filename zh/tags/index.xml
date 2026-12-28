@@ -6,8 +6,50 @@
     <description>Recent content in Tags on Ryan&#39;s Blog</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>zh</language>
-    <lastBuildDate>Sun, 28 Jun 2026 11:18:33 +1200</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:10:00 +1300</lastBuildDate>
     <atom:link href="https://ryanwooa.github.io/zh/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Claude</title>
+      <link>https://ryanwooa.github.io/zh/tags/claude/</link>
+      <pubDate>Mon, 28 Dec 2026 14:10:00 +1300</pubDate>
+      <guid>https://ryanwooa.github.io/zh/tags/claude/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Divoom</title>
+      <link>https://ryanwooa.github.io/zh/tags/divoom/</link>
+      <pubDate>Mon, 28 Dec 2026 14:10:00 +1300</pubDate>
+      <guid>https://ryanwooa.github.io/zh/tags/divoom/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Docker</title>
+      <link>https://ryanwooa.github.io/zh/tags/docker/</link>
+      <pubDate>Mon, 28 Dec 2026 14:10:00 +1300</pubDate>
+      <guid>https://ryanwooa.github.io/zh/tags/docker/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>NAS</title>
+      <link>https://ryanwooa.github.io/zh/tags/nas/</link>
+      <pubDate>Mon, 28 Dec 2026 14:10:00 +1300</pubDate>
+      <guid>https://ryanwooa.github.io/zh/tags/nas/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Node.js</title>
+      <link>https://ryanwooa.github.io/zh/tags/node.js/</link>
+      <pubDate>Mon, 28 Dec 2026 14:10:00 +1300</pubDate>
+      <guid>https://ryanwooa.github.io/zh/tags/node.js/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Notion</title>
+      <link>https://ryanwooa.github.io/zh/tags/notion/</link>
+      <pubDate>Mon, 28 Dec 2026 14:10:00 +1300</pubDate>
+      <guid>https://ryanwooa.github.io/zh/tags/notion/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Javascript</title>
       <link>https://ryanwooa.github.io/zh/tags/javascript/</link>
@@ -146,13 +188,6 @@
       <link>https://ryanwooa.github.io/zh/tags/aws/</link>
       <pubDate>Sat, 04 May 2024 16:37:00 +1300</pubDate>
       <guid>https://ryanwooa.github.io/zh/tags/aws/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Node.js</title>
-      <link>https://ryanwooa.github.io/zh/tags/node.js/</link>
-      <pubDate>Sat, 04 May 2024 16:37:00 +1300</pubDate>
-      <guid>https://ryanwooa.github.io/zh/tags/node.js/</guid>
       <description></description>
     </item>
     <item>

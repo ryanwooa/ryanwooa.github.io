@@ -6,8 +6,17 @@
     <description>Recent content in Node.js on Ryan&#39;s Blog</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-US</language>
-    <lastBuildDate>Sat, 04 May 2024 16:37:00 +1300</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:10:00 +1300</lastBuildDate>
     <atom:link href="https://ryanwooa.github.io/en/tags/node.js/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Turning a Divoom Photo Frame into a Desk Info Screen</title>
+      <link>https://ryanwooa.github.io/en/posts/tech/divoomframe/</link>
+      <pubDate>Mon, 28 Dec 2026 14:10:00 +1300</pubDate>
+      <guid>https://ryanwooa.github.io/en/posts/tech/divoomframe/</guid>
+      <description>&lt;p&gt;I have a Divoom Times Frame, a 10.1-inch colour photo frame. It showed photos, it looked nice, and that was about it.&lt;/p&gt;
+&lt;p&gt;Then I kept seeing people hack all kinds of small-screen devices, and I wondered: could I do something with this one too?&lt;/p&gt;
+&lt;p&gt;The photo above is what it looks like now. (For privacy, I edited the people out of the picture on the screen, and the calendar entries are examples.)&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Deploy a React project on AWS EC2</title>
       <link>https://ryanwooa.github.io/en/posts/tech/aws&#43;react/</link>

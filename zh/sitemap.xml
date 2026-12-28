@@ -3,7 +3,7 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://ryanwooa.github.io/zh/posts/tech/</loc>
-    <lastmod>2026-06-28T11:18:33+12:00</lastmod>
+    <lastmod>2026-12-28T14:10:00+13:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
@@ -26,6 +26,136 @@
                 rel="alternate"
                 hreflang="zh"
                 href="https://ryanwooa.github.io/zh/posts/life/"
+                />
+  </url><url>
+    <loc>https://ryanwooa.github.io/zh/tags/claude/</loc>
+    <lastmod>2026-12-28T14:10:00+13:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://ryanwooa.github.io/en/tags/claude/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://ryanwooa.github.io/zh/tags/claude/"
+                />
+  </url><url>
+    <loc>https://ryanwooa.github.io/zh/tags/divoom/</loc>
+    <lastmod>2026-12-28T14:10:00+13:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://ryanwooa.github.io/en/tags/divoom/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://ryanwooa.github.io/zh/tags/divoom/"
+                />
+  </url><url>
+    <loc>https://ryanwooa.github.io/zh/tags/docker/</loc>
+    <lastmod>2026-12-28T14:10:00+13:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://ryanwooa.github.io/en/tags/docker/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://ryanwooa.github.io/zh/tags/docker/"
+                />
+  </url><url>
+    <loc>https://ryanwooa.github.io/zh/tags/nas/</loc>
+    <lastmod>2026-12-28T14:10:00+13:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://ryanwooa.github.io/en/tags/nas/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://ryanwooa.github.io/zh/tags/nas/"
+                />
+  </url><url>
+    <loc>https://ryanwooa.github.io/zh/tags/node.js/</loc>
+    <lastmod>2026-12-28T14:10:00+13:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://ryanwooa.github.io/en/tags/node.js/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://ryanwooa.github.io/zh/tags/node.js/"
+                />
+  </url><url>
+    <loc>https://ryanwooa.github.io/zh/tags/notion/</loc>
+    <lastmod>2026-12-28T14:10:00+13:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://ryanwooa.github.io/en/tags/notion/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://ryanwooa.github.io/zh/tags/notion/"
+                />
+  </url><url>
+    <loc>https://ryanwooa.github.io/zh/</loc>
+    <lastmod>2026-12-28T14:10:00+13:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://ryanwooa.github.io/en/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://ryanwooa.github.io/zh/"
+                />
+  </url><url>
+    <loc>https://ryanwooa.github.io/zh/tags/</loc>
+    <lastmod>2026-12-28T14:10:00+13:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://ryanwooa.github.io/en/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://ryanwooa.github.io/zh/tags/"
+                />
+  </url><url>
+    <loc>https://ryanwooa.github.io/zh/posts/tech/divoomframe/</loc>
+    <lastmod>2026-12-28T14:10:00+13:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://ryanwooa.github.io/en/posts/tech/divoomframe/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://ryanwooa.github.io/zh/posts/tech/divoomframe/"
+                />
+  </url><url>
+    <loc>https://ryanwooa.github.io/zh/posts/</loc>
+    <lastmod>2026-12-28T14:10:00+13:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://ryanwooa.github.io/en/posts/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="https://ryanwooa.github.io/zh/posts/"
                 />
   </url><url>
     <loc>https://ryanwooa.github.io/zh/tags/javascript/</loc>
@@ -67,32 +197,6 @@
                 href="https://ryanwooa.github.io/zh/tags/playwright/"
                 />
   </url><url>
-    <loc>https://ryanwooa.github.io/zh/</loc>
-    <lastmod>2026-06-28T11:18:33+12:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="https://ryanwooa.github.io/en/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh"
-                href="https://ryanwooa.github.io/zh/"
-                />
-  </url><url>
-    <loc>https://ryanwooa.github.io/zh/tags/</loc>
-    <lastmod>2026-06-28T11:18:33+12:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="https://ryanwooa.github.io/en/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh"
-                href="https://ryanwooa.github.io/zh/tags/"
-                />
-  </url><url>
     <loc>https://ryanwooa.github.io/zh/tags/testing/</loc>
     <lastmod>2026-06-28T11:18:33+12:00</lastmod>
     <xhtml:link
@@ -117,19 +221,6 @@
                 rel="alternate"
                 hreflang="zh"
                 href="https://ryanwooa.github.io/zh/tags/website/"
-                />
-  </url><url>
-    <loc>https://ryanwooa.github.io/zh/posts/</loc>
-    <lastmod>2026-06-28T11:18:33+12:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="https://ryanwooa.github.io/en/posts/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh"
-                href="https://ryanwooa.github.io/zh/posts/"
                 />
   </url><url>
     <loc>https://ryanwooa.github.io/zh/tags/google/</loc>
@@ -416,19 +507,6 @@
                 rel="alternate"
                 hreflang="zh"
                 href="https://ryanwooa.github.io/zh/tags/aws/"
-                />
-  </url><url>
-    <loc>https://ryanwooa.github.io/zh/tags/node.js/</loc>
-    <lastmod>2024-05-04T16:37:00+13:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="https://ryanwooa.github.io/en/tags/node.js/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh"
-                href="https://ryanwooa.github.io/zh/tags/node.js/"
                 />
   </url><url>
     <loc>https://ryanwooa.github.io/zh/posts/tech/aws&#43;react/</loc>

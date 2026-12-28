@@ -6,8 +6,16 @@
     <description>Recent content on Ryan&#39;s Blog</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>zh</language>
-    <lastBuildDate>Sun, 28 Jun 2026 11:18:33 +1200</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:10:00 +1300</lastBuildDate>
     <atom:link href="https://ryanwooa.github.io/zh/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>把点音相框改成桌面信息屏</title>
+      <link>https://ryanwooa.github.io/zh/posts/tech/divoomframe/</link>
+      <pubDate>Mon, 28 Dec 2026 14:10:00 +1300</pubDate>
+      <guid>https://ryanwooa.github.io/zh/posts/tech/divoomframe/</guid>
+      <description>&lt;p&gt;我有一台点音（Divoom）的 Times Frame，一块 10.1 寸的彩色电子相框。平时就放放照片，挺好看，但也就这样了。&lt;/p&gt;
+&lt;p&gt;后来看到很多人在改造各种小屏幕设备，我就想：这台能不能也改一下？&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Next.js 项目的 Playwright E2E 实践：多浏览器 &#43; Desktop/Mobile 分层</title>
       <link>https://ryanwooa.github.io/zh/posts/tech/playwrightinnextjs/</link>
@@ -93,7 +101,7 @@
       <link>https://ryanwooa.github.io/zh/about/</link>
       <pubDate>Wed, 14 Feb 2024 17:23:15 +1300</pubDate>
       <guid>https://ryanwooa.github.io/zh/about/</guid>
-      <description>&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-C&#34; data-lang=&#34;C&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;class Me:
+      <description>&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-C&#34; data-lang=&#34;C&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;class Me:
 &lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    def &lt;span style=&#34;color:#a6e22e&#34;&gt;__init__&lt;/span&gt;(self)&lt;span style=&#34;color:#f92672&#34;&gt;:&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        self.name &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;Ryan Wu&amp;#34;&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        self.born_year &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;1993&lt;/span&gt;
